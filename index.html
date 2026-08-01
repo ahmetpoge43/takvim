@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TradingView Ekonomik Takvim</title>
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background-color: #191919; /* Notion Dark Mode Arka Planı */
+    }
+    .tradingview-widget-container {
+      width: 100%;
+      height: 100%;
+    }
+    .tradingview-widget-container__widget {
+      width: 100%;
+      height: 100%;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- TradingView Widget Başlangıcı -->
+  <div class="tradingview-widget-container">
+    <div class="tradingview-widget-container__widget"></div>
+    <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-events.js" async>
+    {
+      "colorTheme": "dark",
+      "isTransparent": false,
+      "width": "100%",
+      "height": "100%",
+      "locale": "tr",
+      "importanceFilter": "-1,0,1",
+      "currencyFilter": "USD,EUR,TRY,GBP,JPY,CAD,AUD"
+    }
+    </script>
+  </div>
+  <!-- TradingView Widget Bitişi -->
+
+</body>
+</html>
